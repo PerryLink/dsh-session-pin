@@ -22,13 +22,5 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm run typecheck
-      - name: Typecheck (published line)
-        run: pnpm run typecheck:ci
-      - run: pnpm run test
-      - run: pnpm run test:coverage
-      - run: pnpm run lint
-      - run: pnpm run check:readmes
-      - run: pnpm run build
-      - run: pnpm run verify:self-contained
-      - run: pnpm run verify:artifacts
+      - name: Check
+        run: pnpm run check
