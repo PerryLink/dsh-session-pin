@@ -23,7 +23,7 @@
 
 > 🪦 **已退役 —— 自 2026-11-18 起停止兼容性更新。** 该能力**官方宿主已自行实现**：DeepSeek Harness **原生自带会话置顶**——`dsh-v0.2.2-rc.4`（2026-11-18）；`dsh-client-ui-workspace` 的会话行菜单与悬停按钮即可置顶/取消置顶，置顶集合在宿主侧持久化，置顶行之间还能拖拽排序，且默认挂载在 Web 组合里。本包唯一剩下的只是外观层（逐 pin 行颜色、看板、标签、保存视图）。👉 **请改用官方内置的会话置顶。** 本仓保留公开以供查阅，但不再跟随宿主变化做兼容性更新。
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 </div>
 

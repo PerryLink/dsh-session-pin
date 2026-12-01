@@ -21,7 +21,7 @@
 
 > 🪦 **APOSENTADO — atualizações de compatibilidade interrompidas desde 2026-11-18.** Esta capacidade agora é **implementada pelo próprio harness oficial**: o DeepSeek Harness **inclui a fixação de sessões nativamente** — o menu da linha e o botão ao passar o mouse em `dsh-v0.2.2-rc.4`（2026-11-18）；`dsh-client-ui-workspace` fixam e desafixam uma sessão, o conjunto persiste no Host e as linhas fixadas se reordenam entre si, tudo montado no bundle Web padrão. O que restava de próprio era apenas a camada visual (cores por fixação, quadros, etiquetas, visões salvas). 👉 **Use a fixação de sessões integrada.** Este repositório permanece público como referência, mas não acompanhará mais as mudanças do host.
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 </div>
 

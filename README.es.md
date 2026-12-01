@@ -21,7 +21,7 @@
 
 > 🪦 **RETIRADO — actualizaciones de compatibilidad detenidas desde el 2026-11-18.** Esta capacidad ahora **la implementa el propio harness oficial**: DeepSeek Harness **incluye el anclaje de sesiones de forma nativa** — el menú de fila y el botón al pasar el cursor en `dsh-v0.2.2-rc.4`（2026-11-18）；`dsh-client-ui-workspace` anclan y desanclan una sesión, el conjunto persiste en el Host y las filas ancladas se reordenan entre sí, todo montado en el bundle Web por defecto. Lo único propio que quedaba era la capa visual (colores por anclaje, tableros, etiquetas, vistas guardadas). 👉 **Use el anclaje de sesiones integrado.** Este repositorio sigue público como referencia, pero no seguirá los cambios del host.
 
-[English](README.md) · [简体中文](README-zh.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+[English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 </div>
 
