@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "会话置顶",
+    "description": "已于 2026-10-05 退役 —— 官方 DeepSeek Harness 已原生支持会话置顶（dsh-client-ui-workspace 的行菜单与悬停按钮）。请用内置置顶；本条目仅为让包名可解析而保留。"
+  }
+}

@@ -69,7 +69,8 @@
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
   "files": [
     "lib",
@@ -88,7 +89,8 @@
     "docs/assets/dsh-session-pin-demo.gif",
     "docs/assets/dsh-session-pin-hero.png",
     "CONTRIBUTING.md",
-    "docs/assets/dsh-session-pin-flow.svg"
+    "docs/assets/dsh-session-pin-flow.svg",
+    "locale/*.json"
   ],
   "dsh": {
     "manifestVersion": 1,

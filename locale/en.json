@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Pin",
+    "description": "RETIRED 2026-10-05 — the official DeepSeek Harness now ships session pinning natively (row menu and hover button in dsh-client-ui-workspace). Use the built-in session pin; this entry stays listed only so the name resolves."
+  }
+}
