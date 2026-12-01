@@ -5,3 +5,4 @@ verify-live/
 .playwright-mcp/
 coverage/
 *.tgz
+.tmp/
